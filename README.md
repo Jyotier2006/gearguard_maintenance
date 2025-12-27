@@ -1,4 +1,4 @@
-GearGuard — The Ultimate Maintenance Tracker
+GearGuard The Ultimate Maintenance Tracker
 GearGuard is a smart maintenance management system that helps organizations track equipment, assign maintenance teams, and manage repair requests in one place.
 The goal is simple:
 Connect Equipment (what is broken), Teams (who fixes it), and Requests (what needs to be done).
